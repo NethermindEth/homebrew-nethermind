@@ -16,8 +16,6 @@ class Nethermind < Formula
   end
 
   def install
-    bin.install Dir['./chainspec']
-    bin.install Dir['./configs']
     bin.install Dir['./Data']
     bin.install Dir['./keystore']
     bin.install Dir['./plugins']
